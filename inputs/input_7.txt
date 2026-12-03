@@ -1,0 +1,9 @@
+ADD /proj/src/main.c
+ADD /proj/src/list.c
+ADD /proj/include/list.h
+ADD /proj/readme.md
+ADD /notes.txt
+DEL /proj/src
+PRINT
+DEL /proj
+PRINT

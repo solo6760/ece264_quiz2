@@ -1,0 +1,7 @@
+ADD /photos
+ADD /music/jazz
+ADD /photos/cat.png
+ADD /music/rock
+ADD /music/jazz/live
+ADD /photos/dog.png
+PRINT

@@ -1,0 +1,11 @@
+ADD /course/ece/hw.c
+ADD /course/ece/labs
+ADD /course/ece/exams/old
+ADD /course/math
+ADD /course/syllabus.pdf
+DEL /course/math
+PRINT
+DEL /course/ece
+PRINT
+DEL /course
+PRINT

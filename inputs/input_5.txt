@@ -1,0 +1,10 @@
+ADD /zeta.txt
+ADD /alpha
+ADD /hw.c
+ADD /hw
+ADD /hw/hwa.c
+ADD /beta/gamma/delta.md
+ADD /hw/a.c
+ADD /abcdefghijklmnopqrstuvwxyza.txt
+ADD /alpha/abcdefghijklmnopqrstuvwxyzabcde
+PRINT

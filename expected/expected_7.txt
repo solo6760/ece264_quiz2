@@ -1,0 +1,17 @@
+ADD /proj/src/main.c -> 1
+ADD /proj/src/list.c -> 1
+ADD /proj/include/list.h -> 1
+ADD /proj/readme.md -> 1
+ADD /notes.txt -> 1
+DEL /proj/src -> 2
+=== Tree ===
+/
+  proj
+    include
+      list.h
+    readme.md
+  notes.txt
+DEL /proj -> 2
+=== Tree ===
+/
+  notes.txt

@@ -1,0 +1,10 @@
+ADD /a.txt
+ADD /b.txt
+ADD /c.txt
+ADD /d.txt
+DEL /a.txt
+DEL /c.txt
+DEL /d.txt
+PRINT
+DEL /b.txt
+PRINT

@@ -1,0 +1,5 @@
+PRINT
+ADD /readme.txt
+ADD /main.c
+ADD /docs/notes.txt
+PRINT

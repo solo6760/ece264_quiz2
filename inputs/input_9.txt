@@ -1,0 +1,13 @@
+ADD /docs/plan.txt
+ADD /docs/draft
+DEL /docs/missing.txt
+DEL /nothere/plan.txt
+DEL /docs/plan
+DEL /docs/draft/x.c
+DEL /docs.txt
+PRINT
+DEL /docs/plan.txt
+DEL /docs/plan.txt
+PRINT
+DEL /docs
+PRINT

@@ -1,0 +1,15 @@
+ADD /photos -> 1
+ADD /music/jazz -> 1
+ADD /photos/cat.png -> 1
+ADD /music/rock -> 1
+ADD /music/jazz/live -> 1
+ADD /photos/dog.png -> 1
+=== Tree ===
+/
+  photos
+    cat.png
+    dog.png
+  music
+    jazz
+      live
+    rock

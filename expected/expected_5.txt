@@ -1,0 +1,22 @@
+ADD /zeta.txt -> 1
+ADD /alpha -> 1
+ADD /hw.c -> 1
+ADD /hw -> 1
+ADD /hw/hwa.c -> 1
+ADD /beta/gamma/delta.md -> 1
+ADD /hw/a.c -> 1
+ADD /abcdefghijklmnopqrstuvwxyza.txt -> 1
+ADD /alpha/abcdefghijklmnopqrstuvwxyzabcde -> 1
+=== Tree ===
+/
+  zeta.txt
+  alpha
+    abcdefghijklmnopqrstuvwxyzabcde
+  hw.c
+  hw
+    hwa.c
+    a.c
+  beta
+    gamma
+      delta.md
+  abcdefghijklmnopqrstuvwxyza.txt

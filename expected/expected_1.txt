@@ -1,0 +1,11 @@
+=== Tree ===
+/
+ADD /readme.txt -> 1
+ADD /main.c -> 1
+ADD /docs/notes.txt -> 1
+=== Tree ===
+/
+  readme.txt
+  main.c
+  docs
+    notes.txt

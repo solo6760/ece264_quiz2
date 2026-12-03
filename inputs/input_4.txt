@@ -1,0 +1,10 @@
+ADD /src/main.c
+ADD /src/util.c
+ADD /src/main.c
+ADD /src
+ADD /docs
+ADD /docs
+ADD /src/util.h
+ADD /docs/guide.md
+ADD /docs/guide.md
+PRINT

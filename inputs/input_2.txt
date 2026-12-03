@@ -1,0 +1,6 @@
+ADD /ece/hw/one/main.c
+ADD /ece/hw/two/main.c
+ADD /ece/lab/report.pdf
+ADD /ece/hw/one/coder.h
+ADD /ece/hw/two/coder.h
+PRINT

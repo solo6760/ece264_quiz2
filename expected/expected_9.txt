@@ -1,0 +1,21 @@
+ADD /docs/plan.txt -> 1
+ADD /docs/draft -> 1
+DEL /docs/missing.txt -> 0
+DEL /nothere/plan.txt -> 0
+DEL /docs/plan -> 0
+DEL /docs/draft/x.c -> 0
+DEL /docs.txt -> 0
+=== Tree ===
+/
+  docs
+    plan.txt
+    draft
+DEL /docs/plan.txt -> 1
+DEL /docs/plan.txt -> 0
+=== Tree ===
+/
+  docs
+    draft
+DEL /docs -> 0
+=== Tree ===
+/

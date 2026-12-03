@@ -1,0 +1,23 @@
+ADD /course/ece/hw.c -> 1
+ADD /course/ece/labs -> 1
+ADD /course/ece/exams/old -> 1
+ADD /course/math -> 1
+ADD /course/syllabus.pdf -> 1
+DEL /course/math -> 0
+=== Tree ===
+/
+  course
+    ece
+      hw.c
+      labs
+      exams
+        old
+    syllabus.pdf
+DEL /course/ece -> 1
+=== Tree ===
+/
+  course
+    syllabus.pdf
+DEL /course -> 1
+=== Tree ===
+/

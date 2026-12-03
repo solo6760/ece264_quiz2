@@ -1,0 +1,17 @@
+ADD /ece/hw/one/main.c -> 1
+ADD /ece/hw/two/main.c -> 1
+ADD /ece/lab/report.pdf -> 1
+ADD /ece/hw/one/coder.h -> 1
+ADD /ece/hw/two/coder.h -> 1
+=== Tree ===
+/
+  ece
+    hw
+      one
+        main.c
+        coder.h
+      two
+        main.c
+        coder.h
+    lab
+      report.pdf

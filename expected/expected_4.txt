@@ -1,0 +1,17 @@
+ADD /src/main.c -> 1
+ADD /src/util.c -> 1
+ADD /src/main.c -> 0
+ADD /src -> 0
+ADD /docs -> 1
+ADD /docs -> 0
+ADD /src/util.h -> 1
+ADD /docs/guide.md -> 1
+ADD /docs/guide.md -> 0
+=== Tree ===
+/
+  src
+    main.c
+    util.c
+    util.h
+  docs
+    guide.md

@@ -1,0 +1,13 @@
+ADD /a.txt -> 1
+ADD /b.txt -> 1
+ADD /c.txt -> 1
+ADD /d.txt -> 1
+DEL /a.txt -> 1
+DEL /c.txt -> 1
+DEL /d.txt -> 1
+=== Tree ===
+/
+  b.txt
+DEL /b.txt -> 1
+=== Tree ===
+/

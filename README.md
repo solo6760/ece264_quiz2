@@ -299,4 +299,6 @@ Submit only `filetree.c` to Gradescope.
 - **Memory Safety (Valgrind: no leaks, no invalid reads/writes):** 10%
 # ece264_quiz2
 #   e c e 2 6 4 _ q u i z 2  
+ # ece264_quiz2
+#   e c e 2 6 4 _ q u i z 2  
  
